@@ -1,4 +1,4 @@
-nama : CI Pipeline
+name : CI Pipeline
 
 on:
   push:
@@ -22,6 +22,6 @@ jobs:
 
     - name: Run the application
       run: npm run
-      
+
     - name: Run tests
       run: npm test
